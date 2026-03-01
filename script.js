@@ -1,5 +1,5 @@
 /**
- * EcoTransit - Smart Bin Demo Application
+ * EcoTap - Smart Bin Demo Application
  * AMD Slingshot Hackathon Submission
  */
 
@@ -33,7 +33,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 function initializeDemo() {
-    console.log('EcoTransit Demo initialized');
+    console.log('EcoTap Demo initialized');
     updateUI();
     addLogEntry('System initialized - AMD Ryzen AI ready', 'system');
 }
