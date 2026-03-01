@@ -1,0 +1,4 @@
+car
+yes
+truck
+no

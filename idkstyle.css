@@ -1,0 +1,38 @@
+.container{display: flex;
+        flex-wrap: wrap;
+        flex-direction: column;
+        justify-content: space-around;
+        border: 4px solid black;
+        width: 1400px;
+        height: 300px;}
+
+.parent{width:100px;
+        height:150px;
+        border: 4px solid black;
+        margin-left: 30px;}
+
+#box1{background-image: url(hagon.png);
+        height: 80%;
+        background-size: cover;}
+
+#box2{text-align: center;}
+
+#loader {
+    width: 500px;
+    height: 500px;
+    border: solid lightpink 20px;
+    border-radius: 50%;
+    border-top: 20px solid brown;
+    animation: spinAnimate 10s ease-in-out infinite;
+    background-image: url(hagon.png);
+    background-size: cover;
+}
+
+@keyframes spinAnimate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}

@@ -1,0 +1,67 @@
+JavaScript
+What is JavaScript ?
+it is a scripting language that is used to develop websites
+it adds functionality and behavior to a website, allowing visitors to interact with the content
+its an object oriented programming language that uses JIT compiler
+it is easy, simple and very compatible with HTML-CSS
+it is must to have skill for any software engineer rule, there are many jobs that are hiring JavaScript developers.
+
+JavaScript Types are Dynamic
+JavaScript has dynamic types this means that the same variable can be used to hold different data types:
+let x;
+x=5;
+x="John";
+
+JavaScript Code
+lets understand different ways to write JS code
+we can write it in 3 ways
+console
+script tag
+external JS file
+
+Variables:
+variable is a name of a memory location where the data is stored
+var name = "Anil";
+
+Variable Convention:
+Variable names should begin with a letter,$ or an underscore
+first character can be letter, $, followed by any combination of letter or digits
+a variable name cannot be any keyword as they are reserved for special purposes
+they are case sensitive for ex x and X are different variables
+
+Declare a variable:
+there are 3 ways to declare a variable:
+var: declares a variable
+let: declares a block variable
+const: declares a block constant
+
+underscore(snakecasting rule)
+----first_name,last_name,master_card,inter_city
+uppercamelcase(pascalcase)
+----FirstName,LastName,MasterCard,InterCity
+lowercamelcase
+----firstname,lastname,mastercard,intercity
+
+let and var
+variables defined with let cannot be redeclared
+variables defined with let must be declared before use
+variables defined with let have blocks scope
+
+note: with var you can redeclare a variable anywhere in the program
+
+JavaScript primitive data types
+number: represents numeric values
+string: represents sequence of characters
+Boolean: represents Boolean value either true or false
+undefined: represents undefined value
+null: represents null
+typeof() is used to find the data type
+
+logical operators:
+and-()&&()
+or-()||()
+not-!()
+
+use +prompt to read var as int
+
+SVG Scalable Vector Graphics:

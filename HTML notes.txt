@@ -1,0 +1,82 @@
+iframe Tag
+used to embed one website inside other website
+<iframe src="https://youtube.com" width="500" height="600"</!frame>
+
+HTML comments are sections of code within an HTML document that are ignored by the web browsers and are not displayed on the webpage.
+They serve as vital tool for developers to add notes, explanations, or reminders within their code, add comments by pressing ctrl+/
+Video Tag
+used to embed videos inside the website
+<video src="myVid.mp4">My video</video>
+some of the important attributes are:
+height
+width
+controls
+loop
+autoplay
+
+Marquee Tag
+used to create scrolling text in webpage
+<marquee
+	behavior="scroll"
+	direction="lefts"
+	bgcolor="yellow"
+	scrollamount="10">
+	<h1>Scrolling text</h1>
+</marquee>
+
+List in HTML
+used to list contents using numbers or bullet points
+two types:
+ordered lists
+unordered lists
+definition list
+
+Tables
+thead used to include the contents of the table header items into a single section in the code
+tbody used to include the contents of the table data items into a single section in the code
+colspan attribute used to create cells that spans over multiple columns
+
+Forms
+forms are used to collect user data 
+eg sign up/login/contact me etc
+<form>
+	
+
+input
+input is an element within form
+used to input data like username or password
+can be of different types:
+text
+password
+radio
+checkbox
+<input type="text" placeholder="this is an example">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
