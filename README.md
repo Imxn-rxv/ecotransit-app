@@ -1,4 +1,4 @@
-# EcoTransit - Smart Recycling to Transit App
+# EcoTap - Smart Recycling to Transit App
 
 A modern landing page for an eco-friendly transit solution that converts recyclables into transit credits. Built with AMD Ryzen AI for edge computing.
 
@@ -112,3 +112,4 @@ MIT License - Feel free to use for your project!
 ---
 
 Built for AMD Slingshot Hackathon 🚀
+
